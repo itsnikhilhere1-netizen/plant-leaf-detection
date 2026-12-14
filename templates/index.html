@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Leaf Disease Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <h1>Plant Leaf Disease Detection Using AI</h1>
+
+    <p>Upload a plant leaf image to detect possible diseases.</p>
+
+    <input type="file" id="leafImage" accept="image/*">
+
+    <br><br>
+
+    <button id="predictBtn">Predict Disease</button>
+
+    <br><br>
+
+    <img
+        id="preview"
+        src=""
+        alt="Plant Leaf Preview"
+        style="display:none; max-width:300px;"
+    >
+
+    <p id="message"></p>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>

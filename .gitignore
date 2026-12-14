@@ -1,0 +1,5 @@
+.venv/
+archive/
+dataset/
+uploads/
+plant_model_old.keras
